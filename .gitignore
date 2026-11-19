@@ -1,0 +1,12 @@
+**/bin/
+**/obj/
+.tools/
+.vs/
+.idea/
+artifacts/
+*.user
+.env
+.env.*
+settings.json
+*.pfx
+*.p12
